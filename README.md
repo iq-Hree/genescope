@@ -132,3 +132,7 @@ docs/              Study guide, deployment and presentation notes
 Created by **[YOUR NAME]** as an independent educational bioinformatics project. The code and documentation were developed with help from Claude, an AI coding assistant.
 
 The project relies on [Biopython](https://biopython.org), [Streamlit](https://streamlit.io), [Plotly](https://plotly.com/python/) and [three.js](https://threejs.org). A copy of three.js 0.170.0 (MIT licence) is included in `static/`. The insulin sequence is public data from NCBI.
+
+## Licence
+
+GeneScope is available under the [MIT licence](LICENSE). The included copy of three.js has its own MIT licence, held by the three.js authors.
