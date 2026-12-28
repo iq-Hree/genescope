@@ -129,7 +129,7 @@ docs/              Study guide, deployment and presentation notes
 
 ## Author and attribution
 
-Created by **[YOUR NAME]** as an independent educational bioinformatics project. The code and documentation were developed with help from Claude, an AI coding assistant.
+Created by **Ishraq Hossain** as an independent educational bioinformatics project. The code and documentation were developed with help from Claude, an AI coding assistant.
 
 The project relies on [Biopython](https://biopython.org), [Streamlit](https://streamlit.io), [Plotly](https://plotly.com/python/) and [three.js](https://threejs.org). A copy of three.js 0.170.0 (MIT licence) is included in `static/`. The insulin sequence is public data from NCBI.
 

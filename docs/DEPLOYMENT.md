@@ -8,7 +8,7 @@ Do these steps in order. You need free GitHub and Streamlit accounts.
 .venv\Scripts\python -m pytest
 ```
 
-Every test should pass. In `README.md`, replace `[YOUR NAME]`.
+Every test should pass.
 
 ## 2. Create the GitHub repository
 
@@ -22,7 +22,7 @@ On GitHub, choose **New repository**.
 
 ## 3. Upload the code
 
-The project already has a local Git repository with a first commit. If you changed anything since, such as your name in the README, commit it:
+The project already has a local Git repository with a first commit. If you changed anything since, commit it:
 
 ```powershell
 git add .
