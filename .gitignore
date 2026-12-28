@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets must never be committed
+.env
+.streamlit/secrets.toml
+
+# Local tools and system files
+.claude/
+.taste-skill/
+.DS_Store
+Thumbs.db

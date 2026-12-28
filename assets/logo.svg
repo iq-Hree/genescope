@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 40" role="img" aria-label="GeneScope">
+  <g fill="none" stroke-linecap="round" stroke-width="3">
+    <path d="M11 12h12M9.500 20h15M11 28h12" stroke="#A78BFA" stroke-width="2.500"/>
+    <path d="M9 4c0 11 16 9 16 16s-16 5-16 16" stroke="#22D3EE"/>
+    <path d="M25 4c0 11-16 9-16 16s16 5 16 16" stroke="#F1F5F9"/>
+  </g>
+  <text x="42" y="28" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#F1F5F9">GeneScope</text>
+</svg>

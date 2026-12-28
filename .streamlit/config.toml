@@ -1,0 +1,28 @@
+# "Deep Genome" design system.
+[theme]
+base = "dark"
+primaryColor = "#22D3EE"
+backgroundColor = "#07111F"
+secondaryBackgroundColor = "#101E30"
+textColor = "#F1F5F9"
+linkColor = "#22D3EE"
+borderColor = "#1E3048"
+codeBackgroundColor = "#0B1828"
+baseRadius = "8px"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&display=swap, sans-serif"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap, monospace"
+
+[server]
+# Largest upload in MB. The base limit in modules/config.py is stricter.
+maxUploadSize = 1
+# Serves the 3D library and the still image from the static/ folder.
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hide developer buttons from visitors.
+toolbarMode = "viewer"
