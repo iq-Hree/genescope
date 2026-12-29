@@ -7,6 +7,8 @@ GeneScope is already published:
 
 To update both, commit your changes and run `git push`. Streamlit then updates the app by itself, usually within a few minutes.
 
+If you changed `assets/helix.css` or `assets/helix.js`, also restart the app, because it reads those files only when it starts. At <https://share.streamlit.io>, open the menu beside the app and choose **Reboot**.
+
 The steps below record how it was done, in case you need to do it again.
 
 Do these steps in order. You need free GitHub and Streamlit accounts.
