@@ -62,7 +62,9 @@ button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 @container (min-width: 700px) {
   [data-mode=explorer] .gx-card { grid-template-columns: auto auto 1fr auto auto; }
 }
-@media (max-width: 759px) {
+@media (max-width: 1199px) { .gx-hint { max-width: 40ch; } }
+/* Below 1024px the model sits under the text, so the two never overlap. */
+@media (max-width: 1023px) {
   .gx[data-mode=hero] { min-height: 0; background: radial-gradient(ellipse 90% 40% at 50% 62%, #12263d, #07111F); }
   .gx-inner { padding: 28px 16px 24px; display: block; }
   h1 { font-size: clamp(2.4rem, 11.5vw, 3.2rem); }
@@ -77,6 +79,15 @@ button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
   [data-mode=hero] .gx-card .gx-pair { grid-row: 2 / 4; }
   [data-mode=hero] .gx-pos { grid-column: 1 / -1; }
   [data-mode=hero] .gx-controls { grid-column: 1 / -1; }
+  .gx-hint { max-width: none; }
+}
+@media (min-width: 760px) and (max-width: 1023px) {
+  .gx-inner { padding: 48px 32px 32px; }
+  [data-mode=hero] canvas, [data-mode=hero] .gx-still { height: 420px; bottom: 222px; }
+  [data-mode=hero] .gx-card { margin-top: 420px; }
+  [data-mode=hero] .gx-still { object-position: 72% 50%; }
+}
+@media (max-width: 759px) {
   [data-mode=explorer] .gx-card { grid-template-columns: auto 1fr; }
   [data-mode=explorer] .gx-controls { grid-column: 1 / -1; grid-template-columns: 44px 44px 1fr; margin-top: 8px; }
   [data-mode=explorer] .gx-pos { grid-column: 1 / -1; }

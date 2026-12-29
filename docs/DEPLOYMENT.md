@@ -1,5 +1,14 @@
 # Publish GeneScope
 
+GeneScope is already published:
+
+- App: <https://genescope-dna.streamlit.app>
+- Code: <https://github.com/iq-Hree/genescope>
+
+To update both, commit your changes and run `git push`. Streamlit then updates the app by itself, usually within a few minutes.
+
+The steps below record how it was done, in case you need to do it again.
+
 Do these steps in order. You need free GitHub and Streamlit accounts.
 
 ## 1. Check it locally

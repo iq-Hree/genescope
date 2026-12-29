@@ -189,7 +189,7 @@ export default function (component) {
       width = w; height = h;
       renderer.setPixelRatio(ratio); renderer.setSize(w, h, false);
       // The explorer box is wide, so it only leans on narrow phones.
-      const small = hero ? w < 760 : w / h < 1.4;
+      const small = hero ? innerWidth < 1024 : w / h < 1.4;
       // Choose how many angstroms fit in the canvas height, then derive distance.
       const view = hero ? (small ? 46 : w < 1100 ? 58 : 54) : (small ? 62 : 40);
       pixels = h / view;

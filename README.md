@@ -6,6 +6,8 @@ GeneScope is a web application for learning how basic DNA sequence analysis work
 
 This is an independent educational project. It is not clinically validated and must not be used for diagnosis or medical decisions. The current version uses fixed, published biological rules and contains no AI model.
 
+**Try it:** [genescope-dna.streamlit.app](https://genescope-dna.streamlit.app)
+
 ![Landing page](assets/screenshots/home.jpg)
 
 ## Objectives
