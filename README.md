@@ -125,7 +125,7 @@ modules/           Calculations, charts, reports and settings
 tests/             Automated tests
 assets/            Logo, styles, 3D scene code and screenshots
 static/            three.js library and still images of the 3D model
-docs/              Study guide, deployment and presentation notes
+docs/              Study guide and deployment notes
 .streamlit/        Theme and server settings
 ```
 
